@@ -6,13 +6,13 @@ Mirai Cursors 是一組基於 Mirai 創作之二創滑鼠游標的 Linux 滑鼠�
 
 | 資料夾 | 主題名稱 | 原始項目連結 |
 | --- | --- | --- |
-| `Lami` | Lami - A Cup of Code and Coffee | |
-| `NTE_L` | NTE - Lacrimosa | |
-| `Onizuka_NatsumiDay` | Onizuka Natsumi (Day) | |
-| `Onizuka_NatsumiNight` | Onizuka Natsumi (Night) | |
-| `Rika_Beo` | Rika Beo | |
-| `Rika_Lilith` | Rika Lilith | |
-| `Rubinite` | Rubinite | |
+| `Lami` | Lami - A Cup of Code and Coffee | https://drive.google.com/file/d/1olv8dUHuAZTMPkBepP66ZPOxFc92GryF/view |
+| `NTE_L` | NTE - Lacrimosa | https://drive.google.com/file/d/1LKlROG_XPdGl6BwvaPWqtFZO3GnkWfGn/view |
+| `Onizuka_NatsumiDay` | Onizuka Natsumi (Day) | https://drive.google.com/file/d/19FHMME8nh-t9xwrNc86LqjdBXoeVxIRT/view |
+| `Onizuka_NatsumiNight` | Onizuka Natsumi (Night) | https://drive.google.com/file/d/1J1WkHrLXkTOcAnw2xRThS35OsVGkPSG-/view |
+| `Rika_Beo` | Rika Beo | https://drive.google.com/file/d/1ORIgHJ8lpg4OGqseonWz_mKVCcw7yV88/view |
+| `Rika_Lilith` | Rika Lilith | https://drive.google.com/file/d/1BKtHPTwop3AH6fLHpSRjpg2r6apsK4GY/view |
+| `Rubinite` | Rubinite | https://drive.google.com/file/d/1-81LvIUaapgrADoIBQcpwhDW-iXzjDBO/view |
 
 ## 安裝
 
