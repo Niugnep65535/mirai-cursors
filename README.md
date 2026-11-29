@@ -54,6 +54,8 @@ python3 convert_to_xcursor.py --inf /path/to/install.inf --output ./dist
 
 預設使用目前目錄的 `install.inf`，並將輸出寫入 `dist/`。轉換後會產生主題資料夾及同名 `.tar.gz` 壓縮檔。工具支援包含 BMP/DIB 影格的 ANI/CUR；含 PNG 影格的 CUR 不支援。此儲存庫目前提供的是已轉換好的主題，沒有附上轉檔所需的 ANI 原始檔與 `install.inf`。
 
+轉換工具的環境為 Python 3.14.10（Arch 官方倉庫在 2026/11/29 的版本），不保證更新或更舊的版本可以使用。
+
 ## 授權與來源
 
 游標素材與轉換工具採用不同條款。游標素材目前為保留所有權利，僅允許私人下載與安裝；不可修改、散布、重新發布或營利使用。素材相關授權說明及原作者同意紀錄請見 [LICENSE.md](LICENSE.md)。
