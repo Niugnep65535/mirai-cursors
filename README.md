@@ -7,6 +7,7 @@ Mirai Cursors 是一組基於 Mirai 創作之二創滑鼠游標的 Linux 滑鼠�
 | 資料夾 | 主題名稱 | 原始項目連結 |
 | --- | --- | --- |
 | `Lami` | Lami - A Cup of Code and Coffee | https://drive.google.com/file/d/1olv8dUHuAZTMPkBepP66ZPOxFc92GryF/view |
+| `Hoshihana-Runana` | Hoshihana Runana | https://drive.google.com/file/d/1xv_M5UFphPqguT8oz_ejt6lFfpFIPCFW/view |
 | `NTE_L` | NTE - Lacrimosa | https://drive.google.com/file/d/1LKlROG_XPdGl6BwvaPWqtFZO3GnkWfGn/view |
 | `Onizuka_NatsumiDay` | Onizuka Natsumi (Day) | https://drive.google.com/file/d/19FHMME8nh-t9xwrNc86LqjdBXoeVxIRT/view |
 | `Onizuka_NatsumiNight` | Onizuka Natsumi (Night) | https://drive.google.com/file/d/1J1WkHrLXkTOcAnw2xRThS35OsVGkPSG-/view |
