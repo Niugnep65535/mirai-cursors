@@ -2,6 +2,8 @@
 
 Mirai Cursors 是一組基於 Mirai 創作之二創滑鼠游標的 Linux 滑鼠游標主題，採用 Xcursor 格式，可用於 KDE Plasma 等支援 Xcursor 的桌面環境。每個主題資料夾都包含 `index.theme` 和 `cursors/`。
 
+**請支持原作者！**[米拉的 Linktree](https://linktr.ee/miraisosad)
+
 ## 主題列表
 
 | 資料夾 | 主題名稱 | 原始項目連結 |
