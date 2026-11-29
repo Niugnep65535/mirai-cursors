@@ -23,10 +23,13 @@ Mirai Cursors 是一組基於 Mirai 創作之二創滑鼠游標的 Linux 滑鼠�
 
 ```sh
 mkdir -p ~/.local/share/icons
-cp -r Lami NTE_L Onizuka_NatsumiDay Onizuka_NatsumiNight Rika_Beo Rika_Lilith Rubinite ~/.local/share/icons/
+cp -r Lami NTE_L Onizuka_NatsumiDay Onizuka_NatsumiNight \
+    Hoshihana-Runana Rika_Beo Rika_Lilith Rubinite ~/.local/share/icons/
 ```
 
 也可以只複製想使用的主題資料夾。若桌面環境只搜尋 `~/.icons`，可改為安裝至該目錄。
+
+部份桌面環境支援「從檔案安裝」。可在 [Releases](https://github.com/Niugnep65535/mirai-cursors/releases) 中選擇想使用的主題之 `.tar.gz` 文件安裝。
 
 ### 選擇主題
 
