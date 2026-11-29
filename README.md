@@ -4,6 +4,10 @@ Mirai Cursors 是一組基於 Mirai 創作之二創滑鼠游標的 Linux 滑鼠�
 
 **請支持原作者！**[米拉的 Linktree](https://linktr.ee/miraisosad)
 
+## 效果預覽
+
+![](assets/preview.png)
+
 ## 主題列表
 
 | 資料夾 | 主題名稱 | 原始項目連結 |
