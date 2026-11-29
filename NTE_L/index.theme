@@ -1,0 +1,9 @@
+[Icon Theme]
+Name=NTE - Lacrimosa
+Comment=Converted from install.inf for KDE Plasma
+Inherits=breeze_cursors
+Directories=cursors
+
+[cursors]
+Size=32
+Context=Cursors
